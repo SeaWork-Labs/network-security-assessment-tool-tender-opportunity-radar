@@ -1,0 +1,19 @@
+display_name: "网络安全测评工具招投标商机雷达"
+display_name_en: "Network Security Assessment Tool Tender Radar"
+short_description: "发现网络安全测评工具采购商机，核验标的性质、检测范围与并发授权、漏洞库订阅与验收条款"
+description: "查询以网络安全测评工具（软件许可、工具箱与检测一体机）为标的的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖漏洞扫描与检测系统、安全基线核查与配置核查工具、弱口令与资产探测工具、渗透测试与安全测试工具平台、代码安全审计工具、等保检查工具箱及配套授权订阅、漏洞库与规则库升级、部署实施与培训验收。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分工具本体采购、授权订阅与特征库续费、配套实施三类业务形态。公告仅写「网络安全测评」「漏洞扫描」「等保测评」而未披露是工具采购还是服务外包的，标「标的性质待核验」并列候选。工具形态、型号规格、检测范围与并发授权、扫描策略与漏洞库口径、部署方式、验收与资质一律以公告原文为准，不预设品牌型号与参数，不评价检出能力，不代为选型、报价或投标。排除等保测评与密评、渗透测试与风险评估等测评服务，防火墙与 WAF 等防护产品，靶场实训与通用软件测试服务、扫描设备与机房集成总包。"
+default_prompt: "使用 $network-security-assessment-tool-tender-opportunity-radar 查找网络安全测评工具采购商机，并依据公告核验标的性质、检测范围与并发授权、漏洞库订阅期及部署验收条款。"
+examples_zh:
+  - "查全国近30天网络安全测评工具采购的招标公告，先看第1页。"
+  - "核验这份漏洞扫描系统招标是否写明采购标的为工具产品、检测范围与并发授权、漏洞库订阅期、部署方式与验收要求。"
+  - "分析近6个月安全测评工具公告的地区分布，区分工具本体采购、授权订阅与漏洞库续费、配套部署实施，说明样本范围与限制。"
+examples_en:
+  - "Find network security assessment tool procurement tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this vulnerability scanner tender states that tools are procured rather than services, plus detection scope, concurrency licences, database subscription terms, deployment and acceptance."
+  - "Analyze the regional distribution of security assessment tool notices over the last six months, separating tool procurement, subscriptions and database renewals, and deployment services, and state the sample limits."
+interface:
+  display_name: "网络安全测评工具招投标商机雷达"
+  short_description: "发现网络安全测评工具采购商机，核验标的性质、检测范围与并发授权、漏洞库订阅与验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $network-security-assessment-tool-tender-opportunity-radar 查找并核验网络安全测评工具采购商机。"
